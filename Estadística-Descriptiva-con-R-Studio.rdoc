@@ -1,18 +1,18 @@
 # Estadística Descriptiva con R Studio
 
-# CARGAR LA BASE DE DATOS
+CARGAR LA BASE DE DATOS
 
-# separa las variables de la base de datos
+separa las variables de la base de datos
 
 attach(Data) 
 
 ##########################################################
-#Realizar descriptivo de las variables.
+Realizar descriptivo de las variables.
 ##########################################################
 
-#Univariado descriptivo
+Univariado descriptivo
 
-#calcular n
+calcular n
 
 length(Id)
 
@@ -22,29 +22,32 @@ length(Id)
 ##############################
 
 
-#Crear una tabla a partir de la variable
+Crear una tabla a partir de la variable
 
 tabla<-table(sexo)
 
 tabla
 
 
-#Generar tabla con frecuencia relativa
+Generar tabla con frecuencia relativa
+
 prop.table(tabla)
 
 
+Tabla con porcentaje
 
-#Tabla con porcentaje
 prop.table(tabla)*100
 
 
 
-#Porcentaje con n decimales
+Porcentaje con n decimales
+
 round((prop.table(tabla)*100),2)
 
 
 
-#Gráfico de barras frecuencias
+Gráfico de barras frecuencias
+
 barplot(tabla, main="Distribución por sexo", xlab = "Sexo", ylab = "Frecuencia",
         col = c("cyan", "purple"))
 
