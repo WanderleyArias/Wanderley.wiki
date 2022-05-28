@@ -2,7 +2,9 @@
 
 # CARGAR LA BASE DE DATOS
 
-attach(Data) # separa las variables de la base de datos
+# separa las variables de la base de datos
+
+attach(Data) 
 
 ##########################################################
 #Realizar descriptivo de las variables.
@@ -11,6 +13,7 @@ attach(Data) # separa las variables de la base de datos
 #Univariado descriptivo
 
 #calcular n
+
 length(Id)
 
 
@@ -20,6 +23,7 @@ length(Id)
 
 
 #Crear una tabla a partir de la variable
+
 tabla<-table(sexo)
 
 tabla
